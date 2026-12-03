@@ -24,6 +24,10 @@ Pitch parsing and coordinate helpers are maintained in `lib/helpers/`, including
 implementation details, not separate packages. Upstream attribution and license
 information are in `lib/helpers/LICENSE`.
 
+Scientific and Helmholtz pitch strings accept quarter-tone and three-quarter-tone
+accidentals (`¼#`, `¼b`, `¾#`, `¾b`), matching the spellings produced by `Pitch`.
+Parsing preserves fractional semitone coordinates without rounding.
+
 Note splitting for notation is handled internally by `remus-score`.
 
 ## Timing maps
