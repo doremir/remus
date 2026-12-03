@@ -30,6 +30,14 @@ Parsing preserves fractional semitone coordinates without rounding.
 
 Note splitting for notation is handled internally by `remus-score`.
 
+## Drum voices
+
+`Voice.kind` values `drum`, `drums`, and `single-drum` identify percussion,
+independently of the saved instrument or application source tags. The helpers in
+`lib/drums.js` recognize these kinds (including inherited sub-voice kinds) and
+map unpitched General MIDI category names to MIDI drum keys. Unknown categories
+throw rather than selecting a default drum.
+
 ## Timing maps
 
 `createTimingMap(points)` accepts `{ scoreTime, audioTime }` anchors in seconds
